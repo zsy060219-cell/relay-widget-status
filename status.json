@@ -1,1 +1,1 @@
-{"state":"idle","state_text":"通道已开通，等第一个任务","task":"001","needs_confirm":false,"updated_text":"12月19日 14:15"}
+{"state":"needs_confirm","state_text":"Today 有回信，等你确认","task":"002","needs_confirm":true,"updated_text":"12月19日 20:19"}
